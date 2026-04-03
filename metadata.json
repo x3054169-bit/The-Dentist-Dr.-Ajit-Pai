@@ -1,0 +1,7 @@
+{
+  "name": "The Dentist: Dr. Ajit Pai",
+  "description": "Premium dental clinic in Indore providing expert care with a gentle touch. Specializing in cosmetic, implant, and general dentistry.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
